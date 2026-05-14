@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "546739243131",
+    "project_id": "gerenciador-de-treinos-7bd11",
+    "storage_bucket": "gerenciador-de-treinos-7bd11.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:546739243131:android:f78ce6e176304467fabade",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBhT6d8QFHiFvLnmKLLWoSBxJ-6bmZJ4Cw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
